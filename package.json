@@ -1,0 +1,20 @@
+{
+  "name": "product-manager-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "dexie": "^3.2.4",
+    "next": "13.5.7",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-hook-form": "^7.43.9",
+    "tailwindcss": "^3.4.7",
+    "uuid": "^9.0.0",
+    "next-pwa": "^5.6.0"
+  }
+}
